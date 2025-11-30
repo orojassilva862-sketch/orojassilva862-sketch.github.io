@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SINTRAELECOL - ¡La Dignidad No Se Negocia!</title>
+    <!-- Carga de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Carga de fuentes para impacto visual: Inter y Bebas Neue -->
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Definición de la paleta de colores institucionales de SINTRAELECOL para el CSS */
+        /* Verde Oscuro: #006400 | Amarillo Vibrante: #FFD700 */
+
+        body {
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden; /* Evita el scroll horizontal causado por el marquee */
+        }
+
+        /* 1. Animación principal: Resplandor (Glow) y Pulsación para el titular */
+        .animate-urgent {
+            animation: urgent-glow 1.5s infinite alternate ease-in-out;
+            /* Prioriza la fuente impactante */
+            font-family: 'Bebas Neue', sans-serif;
+        }
+
+        @keyframes urgent-glow {
+            0% {
+                text-shadow: 0 0 5px #ffcf00, 0 0 10px #ffcf00;
+                transform: scale(1.0);
+            }
+            50% {
+                /* Aumenta el resplandor amarillo y la escala */
+                text-shadow: 0 0 20px #ffcf00, 0 0 40px #FFD700, 0 0 60px #FFD700;
+                transform: scale(1.02);
+            }
+            100% {
+                text-shadow: 0 0 5px #ffcf00, 0 0 10px #ffcf00;
+                transform: scale(1.0);
+            }
+        }
+
+        /* 2. Animación de Destello para el Logo */
+        .animate-logo-flash {
+            animation: logo-flash 2s infinite step-end;
+            border-radius: 9999px; /* Asegura la forma redonda para el efecto de destello */
+        }
+
+        @keyframes logo-flash {
+            0%, 20%, 40%, 60%, 80%, 100% {
+                opacity: 1;
+                /* Resplandor suave inicial */
+                box-shadow: 0 0 10px rgba(255, 215, 0, 0.5), 0 0 0 0 #FFD700;
+            }
+            10%, 30%, 50%, 70%, 90% {
+                opacity: 0.9;
+                /* Destello brillante y expansión momentánea */
+                box-shadow: 0 0 30px #FFD700, 0 0 50px #FFFF00, 0 0 0 10px rgba(255, 215, 0, 0.3);
+            }
+        }
+
+        /* 3. Estilo y Animación para el Marquee (texto deslizante) */
+        .marquee-container {
+            padding: 8px 0;
+            white-space: nowrap;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+        }
+
+        .marquee-text {
+            display: inline-block;
+            padding-left: 100%; /* Inicia el texto fuera de la pantalla */
+            animation: marquee-scroll 25s linear infinite;
+            font-weight: 900;
+            letter-spacing: 2px;
+        }
+
+        @keyframes marquee-scroll {
+            0%   { transform: translate(0, 0); }
+            100% { transform: translate(-100%, 0); }
+        }
+    </style>
+</head>
+<body class="bg-gray-800">
+
+    <div class="min-h-screen bg-[#006400] flex flex-col items-center p-0 text-white border-8 border-[#FFD700]">
+        
+        <!-- Marquee Superior: Amarillo Institucional de Fondo -->
+        <div class="marquee-container w-full text-xl sm:text-2xl uppercase bg-[#FFD700] text-[#006400]">
+            <div class="marquee-text">
+                LA DIGNIDAD NO SE FRAGMENTA NI SE NEGOCIA • UNIDAD, FUERZA Y ORGANIZACIÓN • LA DIGNIDAD NO SE FRAGMENTA NI SE NEGOCIA • UNIDAD, FUERZA Y ORGANIZACIÓN
+            </div>
+        </div>
+
+        <!-- Contenido Principal del Banner -->
+        <main class="flex flex-col items-center justify-center py-6 sm:py-12 px-2 w-full max-w-5xl flex-grow">
+            
+            <!-- Logo SINTRAELECOL con Destello -->
+            <div class="p-2 sm:p-4 bg-white animate-logo-flash mb-6">
+                <!-- Por favor, reemplace la siguiente URL con el enlace directo a 'logo sintraelecol.webp' para que se muestre correctamente. -->
+                <img 
+                    src="sintraelecol.png" 
+                    onerror="this.onerror=null; this.src='https://placehold.co/120x120/006400/FFD700?text=LOGO';" 
+                    alt="Logo SINTRAELECOL" 
+                    class="w-28 h-28 sm:w-36 sm:h-36 object-contain"
+                />
+            </div>
+
+            <!-- Titular Central: Animación de Resplandor y Pulsación (animate-urgent) -->
+            <h1 class="font-['Bebas_Neue'] text-5xl sm:text-7xl md:text-8xl text-[#FFD700] text-center mb-6 leading-tight animate-urgent uppercase drop-shadow-lg">
+                LA DIGNIDAD NO SE FRAGMENTA NI SE NEGOCIA
+            </h1>
+
+            <h2 class="text-xl sm:text-2xl text-yellow-300 font-bold text-center mb-8">
+                Compañeras y Compañeros de ESSA - Grupo EPM.
+            </h2>
+
+            <!-- Bloque de Texto Detallado con Fondo Oscuro para mejor contraste -->
+            <div class="bg-gray-900/80 p-6 sm:p-8 rounded-xl shadow-2xl w-full text-base sm:text-lg text-yellow-100 space-y-4 border-4 border-red-500 overflow-hidden">
+                
+                <p class="font-bold text-red-400">
+                    El 27 de noviembre de 2025.
+                </p>
+                <p>
+                    La administración de ESSA, lejos de buscar un diálogo honesto, demostró en la mesa de negociación su ruta: <span class="text-[#FFD700] font-extrabold">la prepotencia y el irrespeto.</span>
+                </p>
+                
+                <p class="font-extrabold text-red-500">
+                    ¡Desenmascaramos la estrategia de la división!
+                </p>
+                <p>
+                    Su único un solo objetivo es <span class="text-[#FFD700] font-extrabold">FRAGMENTAR la Mesa Negociadora</span> y dilatar el inicio de conversaciones para el próximo año.
+                </p>
+
+                <p>
+                    Niegan, otorgan y conceden a <span class="text-[#FFD700] font-extrabold">TROZOS</span>, como si nuestros derechos fueran <span class="text-red-500 font-extrabold">LIMOSNAS</span>. Proponen y quitan a su antojo, intentando reducir derechos conquistados con años de lucha.
+                </p>
+
+                <p class="font-extrabold text-red-500 text-2xl">
+                    ¡La farsa de las "grandes concesiones"!
+                </p>
+                <p>
+                    ESSA, en cabeza de sus delegados, se <span class="text-[#FFD700] font-extrabold">NIEGA a llevar en acta</span> los textos tácitos de GARANTÍAS LEGALES que nos protegen. ¡Quieren disfrazar de grandes logros la simple obligación de respetar la Constitución y la ley!
+                </p>
+                
+                <div class="border-t-4 border-b-4 border-red-600 py-3 my-4 text-center">
+                     <p class="font-extrabold text-red-600 text-3xl sm:text-4xl animate-pulse">
+                        ¡ES UNA BURLA!
+                    </p>
+                </div>
+                
+                <p>
+                    Desconocen nuestra Convención, ignoran la Ley y pretenden silenciar a SINTRAELECOL con una propuesta económica <span class="text-red-500 font-extrabold">IRRISORIA</span> para pago de gastos relacionados con el conflicto laboral.
+                </p>
+
+                <p class="text-center font-black text-red-600 text-2xl pt-2">
+                    ESTO ES UN INTENTO CLARO DE ROMPER LA NEGOCIACIÓN COLECTIVA.
+                </p>
+                
+                <p class="text-center font-black text-3xl sm:text-4xl text-[#FFD700] drop-shadow-md">
+                    ¡NO NOS VAN A INTIMIDAR! ¡NO NOS VAN A DIVIDIR! ¡NO NOS VAN A SOMETER!
+                </p>
+                
+                <p class="text-center italic text-lg pt-4 text-yellow-300">
+                    Este es el momento de estar UNIDOS y FIRMES.
+                </p>
+                <p class="text-center font-black text-3xl sm:text-4xl text-green-300 drop-shadow-md">
+                    ¡LA DIGNIDAD NO SE NEGOCIA! ¡LOS DERECHOS NO SE ENTREGAN!
+                </p>
+                
+                <p class="text-center font-black text-3xl sm:text-4xl text-red-400 pt-2">
+                    ¡UNIDAD, FUERZA Y ORGANIZACIÓN!
+                </p>
+
+                <p class="text-center text-sm pt-4 font-semibold text-gray-400">
+                    SINTRAELECOL SUBDIRECTIVAS SANTANDER - Juntos Defenderemos Nuestro Futuro.
+                </p>
+            </div>
+        </main>
+
+        <!-- Marquee Inferior: Verde Institucional de Fondo con Texto Amarillo -->
+        <div class="marquee-container w-full text-xl sm:text-2xl uppercase mt-auto bg-[#006400] text-[#FFD700]">
+            <div class="marquee-text">
+                ¡UNIDAD, FUERZA Y ORGANIZACIÓN! • LOS DERECHOS NO SE ENTREGAN • ¡UNIDAD, FUERZA Y ORGANIZACIÓN! • LOS DERECHOS NO SE ENTREGAN
+            </div>
+        </div>
+    </div>
+</body>
+</html>
